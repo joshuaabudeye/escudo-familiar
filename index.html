@@ -21,7 +21,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .c{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 10px}
 .pri{background:var(--acc);color:var(--on);border:0;text-align:center;font-weight:700}
 nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line)}
-nav button{flex:1;border:0;background:none;padding:16px 4px;font-size:15px}
+nav button{flex:1;border:0;background:none;padding:16px 2px;font-size:14px}
 nav button[aria-selected=true]{color:var(--acc);font-weight:700;box-shadow:inset 0 3px var(--acc)}
 li{margin-bottom:10px}
 label.c{display:flex;gap:12px;align-items:flex-start}
@@ -58,6 +58,22 @@ input{width:24px;height:24px;flex:none;accent-color:var(--acc)}
 <p><small>Las marcas se guardan solo en este celular, si el navegador lo permite.</small></p>
 </section>
 
+<section id="filtros" hidden>
+<h2>Filtros del celular</h2>
+<p>Esta app no filtra nada por sí sola. Activa estos filtros en tu teléfono. Los menús pueden variar según la versión.</p>
+<div class="c"><strong>iPhone (iOS 26 o posterior)</strong><ul>
+<li>Llamadas: Ajustes &gt; Apps &gt; Teléfono &gt; números desconocidos: pedir motivo o silenciar.</li>
+<li>SMS: Ajustes &gt; Apps &gt; Mensajes &gt; filtrar remitentes desconocidos.</li></ul></div>
+<div class="c"><strong>Android (apps de Google)</strong><ul>
+<li>Llamadas: Teléfono &gt; ⋮ &gt; Ajustes &gt; Identificador de llamada y spam &gt; Filtrar llamadas de spam.</li>
+<li>SMS: Mensajes &gt; foto de perfil &gt; Ajustes &gt; Protección contra spam.</li></ul></div>
+<div class="c"><strong>WhatsApp</strong><ul>
+<li>Ajustes &gt; Privacidad &gt; Llamadas &gt; Silenciar llamadas de desconocidos.</li>
+<li>Ajustes &gt; Privacidad &gt; Avanzado &gt; Bloquear mensajes de cuentas desconocidas.</li></ul></div>
+<div class="c"><strong>Gmail</strong><ul><li>Ante una estafa usa “Denunciar phishing”, no solo borrar.</li></ul></div>
+<p>Ningún filtro atrapa todo. Si silencias desconocidos, revisa las llamadas perdidas: puede ser una entrega o algo del trabajo.</p>
+</section>
+
 <section id="familia" hidden>
 <h2>Protocolo familiar</h2>
 <div class="c"><ol>
@@ -75,6 +91,7 @@ input{width:24px;height:24px;flex:none;accent-color:var(--acc)}
 <button role="tab" data-t="ayuda" aria-selected="true">Me pasa algo</button>
 <button role="tab" data-t="test" aria-selected="false">¿Estafa?</button>
 <button role="tab" data-t="blindaje" aria-selected="false">Blindaje</button>
+<button role="tab" data-t="filtros" aria-selected="false">Filtros</button>
 <button role="tab" data-t="familia" aria-selected="false">Familia</button>
 </nav>
 <script>
